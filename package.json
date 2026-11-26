@@ -62,10 +62,10 @@
   },
   "dependencies": {
     "@modelcontextprotocol/node": "2.1.0",
-    "@modelcontextprotocol/server": "2.0.0",
+    "@modelcontextprotocol/server": "2.1.0",
     "better-sqlite3": "13.0.3",
-    "yaml": "2.9.0",
     "ws": "8.21.3",
+    "yaml": "2.9.0",
     "zod": "4.5.4"
   },
   "devDependencies": {
